@@ -20,3 +20,6 @@
 @media(max-width:1000px){.hero-stats{grid-template-columns:1fr 1fr}.hero-stat.capability h2{font-size:18px}.hero-stat.capability .capability-description{font-size:13px}.capability-proof{font-size:11px}}
 @media(max-width:480px){.hero-stat.capability{padding:18px 14px}.hero-stat.capability h2{font-size:16px}.hero-stat.capability .capability-description{font-size:12px}.hero-stat.capability .label{font-size:8px;letter-spacing:.2px}.capability-proof{font-size:10px}.foundation-row span{font-size:12px}}
 @media(max-width:360px){.hero-stats{grid-template-columns:1fr}}
+/* 2026-11-30 개편: 시스템 구성도, 설계 판단 행, 입력과 결과 목록, 마지막 장의 모바일 규칙 */
+@media screen and (max-width:760px){.ap-cases{grid-template-columns:repeat(3,1fr)}.full-decision{grid-template-columns:1fr!important;gap:4px!important}.cl-row{grid-template-columns:1fr;gap:4px}.cl-strengths{grid-template-columns:1fr!important}}
+@media screen and (max-width:600px){.arch-layer{grid-template-columns:1fr;gap:4px}.arch-tag{text-align:left}.arch-row span{flex:1 1 calc(50% - 6px)}.io-list{columns:1}.ap-cases{grid-template-columns:1fr 1fr}}

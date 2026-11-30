@@ -3,38 +3,38 @@
 <g font-family="PortfolioPretendard, Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif" text-anchor="middle">
 <rect x="40" y="150" width="300" height="260" rx="10" fill="#f0ebf9" stroke="#a897be" stroke-width="2"/>
 <text x="190" y="195" font-size="22" font-weight="700" fill="#45345c">MCP 클라이언트</text>
-<text x="190" y="228" font-size="16" fill="#5a4a6e">Claude Desktop · Claude Code</text>
-<text x="190" y="280" font-size="15" fill="#5a4a6e">tools/list · tools/call</text>
+<text x="190" y="228" font-size="16" fill="#5a4a6e">Claude Desktop / Claude Code</text>
+<text x="190" y="280" font-size="15" fill="#5a4a6e">tools/list / tools/call</text>
 <text x="190" y="305" font-size="15" fill="#5a4a6e">progress notification 수신</text>
-<text x="190" y="330" font-size="15" fill="#5a4a6e">썸네일로 결과 판단 · 재시도</text>
+<text x="190" y="330" font-size="15" fill="#5a4a6e">썸네일로 결과 판단 / 재시도</text>
 <text x="190" y="380" font-size="13" fill="#7a6b8c">stdio (JSON-RPC)</text>
 <rect x="430" y="80" width="340" height="400" rx="10" fill="#ffffff" stroke="#24475d" stroke-width="2.2"/>
 <text x="600" y="122" font-size="22" font-weight="700" fill="#24475d">comfyui-mcp 서버 (FastMCP)</text>
 <rect x="460" y="150" width="280" height="54" rx="6" fill="#e8f2fb" stroke="#83a7c4"/>
-<text x="600" y="173" font-size="15" font-weight="600" fill="#24475d">Tools · Resources</text>
-<text x="600" y="193" font-size="13" fill="#3d5a70">generate · upload · list_models · submit/get_job</text>
+<text x="600" y="173" font-size="15" font-weight="600" fill="#24475d">Tools / Resources</text>
+<text x="600" y="193" font-size="13" fill="#3d5a70">generate / upload / list_models / submit/get_job</text>
 <rect x="460" y="218" width="280" height="54" rx="6" fill="#f6f7f8" stroke="#afb9c1"/>
 <text x="600" y="241" font-size="15" font-weight="600" fill="#33424e">Template Mapper</text>
-<text x="600" y="261" font-size="13" fill="#4d5b66">YAML 매핑 → JSON Schema · 노드 치환</text>
+<text x="600" y="261" font-size="13" fill="#4d5b66">YAML 매핑 → JSON Schema / 노드 치환</text>
 <rect x="460" y="286" width="280" height="54" rx="6" fill="#f6f7f8" stroke="#afb9c1"/>
 <text x="600" y="309" font-size="15" font-weight="600" fill="#33424e">Job Runner</text>
-<text x="600" y="329" font-size="13" fill="#4d5b66">큐잉 · WebSocket 진행률 · 타임아웃 · 폴백</text>
+<text x="600" y="329" font-size="13" fill="#4d5b66">큐잉 / WebSocket 진행률 / 타임아웃 / 폴백</text>
 <rect x="460" y="354" width="280" height="54" rx="6" fill="#f6f7f8" stroke="#afb9c1"/>
 <text x="600" y="377" font-size="15" font-weight="600" fill="#33424e">ComfyUI Client</text>
-<text x="600" y="397" font-size="13" fill="#4d5b66">/prompt · /history · /view · /object_info</text>
-<text x="600" y="450" font-size="13" fill="#64756c">workflows/*.yaml · *.api.json</text>
+<text x="600" y="397" font-size="13" fill="#4d5b66">/prompt / /history / /view / /object_info</text>
+<text x="600" y="450" font-size="13" fill="#64756c">workflows/*.yaml / *.api.json</text>
 <rect x="860" y="150" width="300" height="260" rx="10" fill="#e6f3ec" stroke="#80aa94" stroke-width="2"/>
 <text x="1010" y="195" font-size="22" font-weight="700" fill="#2f5544">ComfyUI</text>
-<text x="1010" y="228" font-size="16" fill="#3f5e4e">GPU 서버 · 노드 그래프 실행</text>
+<text x="1010" y="228" font-size="16" fill="#3f5e4e">GPU 서버 / 노드 그래프 실행</text>
 <text x="1010" y="280" font-size="15" fill="#3f5e4e">HTTP API /prompt /history /view</text>
 <text x="1010" y="305" font-size="15" fill="#3f5e4e">WebSocket /ws 이벤트 스트림</text>
-<text x="1010" y="330" font-size="15" fill="#3f5e4e">executing · progress · executed · error</text>
-<text x="1010" y="380" font-size="13" fill="#5f7c6c">HTTP · WebSocket</text>
+<text x="1010" y="330" font-size="15" fill="#3f5e4e">executing / progress / executed / error</text>
+<text x="1010" y="380" font-size="13" fill="#5f7c6c">HTTP / WebSocket</text>
 <g stroke="#8b9b95" stroke-width="2" fill="none">
 <path d="M 340 250 L 430 250"/><path d="M 430 300 L 340 300"/>
 <path d="M 770 250 L 860 250"/><path d="M 860 300 L 770 300"/>
 </g>
 <g fill="#8b9b95"><polygon points="430,250 420,245 420,255"/><polygon points="340,300 350,295 350,305"/><polygon points="860,250 850,245 850,255"/><polygon points="770,300 780,295 780,305"/></g>
-<text x="385" y="240" font-size="12" fill="#64756c">tool 호출</text><text x="385" y="320" font-size="12" fill="#64756c">진행률·결과</text>
-<text x="815" y="240" font-size="12" fill="#64756c">그래프 큐잉</text><text x="815" y="320" font-size="12" fill="#64756c">이벤트·이미지</text>
+<text x="385" y="240" font-size="12" fill="#64756c">tool 호출</text><text x="385" y="320" font-size="12" fill="#64756c">진행률/결과</text>
+<text x="815" y="240" font-size="12" fill="#64756c">그래프 큐잉</text><text x="815" y="320" font-size="12" fill="#64756c">이벤트/이미지</text>
 </g></svg>

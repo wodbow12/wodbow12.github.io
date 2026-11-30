@@ -255,7 +255,7 @@ summary:focus-visible {
 .competency {
     padding: 23px 20px;
     background: var(--card);
-    border: 1px solid #f0eef6;
+    border: 1px solid #f3eef0;
     border-radius: 7px;
     box-shadow: 0 3px 9px #343e5403
 }
@@ -290,7 +290,7 @@ summary:focus-visible {
 
 .hero-stat {
     padding: 16px 18px;
-    border: 1px solid #f0eef6;
+    border: 1px solid #f3eef0;
     background: var(--card);
     border-radius: 6px
 }
@@ -337,7 +337,7 @@ summary:focus-visible {
 .case {
     margin-bottom: 52px;
     background: var(--card);
-    border: 1px solid #f0eef6;
+    border: 1px solid #f3eef0;
     border-radius: 7px;
     overflow: hidden;
     box-shadow: 0 3px 12px #343e5403;
@@ -918,7 +918,7 @@ th {
 .principle {
     padding: 23px;
     background: #fff;
-    border: 1px solid #f0eef6;
+    border: 1px solid #f3eef0;
     border-radius: 6px
 }
 
@@ -945,7 +945,7 @@ th {
 .tech-section {
     margin-top: 22px;
     background: #fff;
-    border: 1px solid #f0eef6;
+    border: 1px solid #f3eef0;
     padding: 25px;
     border-radius: 6px
 }
@@ -981,7 +981,7 @@ th {
 }
 
 .tech-grid li::before {
-    content: '· ';
+    content: '– ';
     color: #80aaa0
 }
 
@@ -989,7 +989,7 @@ th {
     margin: 0 0 50px;
     padding: 30px;
     background: #fff;
-    border: 1px solid #f0eef6;
+    border: 1px solid #f3eef0;
     border-radius: 7px;
     display: grid;
     grid-template-columns: 1.4fr 1fr;
@@ -1948,8 +1948,8 @@ th {
 }
 
 :root {
-    --green: #0437f2;
-    --mint: #e9eeff
+    --green: #a50034;
+    --mint: #f8e6ec
 }
 
 .hero h1 em,
@@ -1960,7 +1960,7 @@ th {
 .trait,
 .technical-caption .caption-label,
 .principle-evidence {
-    color: #0437f2
+    color: #a50034
 }
 
 .hero h1 em {
@@ -1969,7 +1969,7 @@ th {
 
 .project-intro>p::before,
 .project-no {
-    background: #0437f2
+    background: #a50034
 }
 
 .project-no {
@@ -1977,14 +1977,14 @@ th {
 }
 
 .hero-specialties span {
-    background: #edf1ff;
+    background: #fbeef2;
     border-color: #d3ddff;
-    color: #0437f2
+    color: #a50034
 }
 
 .capability-proof,
 .foundation-row b {
-    color: #0437f2
+    color: #a50034
 }
 
 .hero-stat.capability:hover {
@@ -1998,21 +1998,21 @@ th {
 }
 
 .case .case-details>summary {
-    color: #0437f2;
-    background: #edf1ff
+    color: #a50034;
+    background: #fbeef2
 }
 
 .button,
 .mail-link {
-    background: #0437f2;
-    border-color: #0437f2;
+    background: #a50034;
+    border-color: #a50034;
     color: #fff
 }
 
 .button.secondary {
-    background: #edf1ff;
-    border-color: #d2dcff;
-    color: #0437f2
+    background: #fbeef2;
+    border-color: #ecc2cf;
+    color: #a50034
 }
 
 .principle-evidence {
@@ -2020,7 +2020,7 @@ th {
 }
 
 .pill.secondary {
-    background: #e9eeff;
+    background: #f8e6ec;
     border-color: #dce4ff
 }
 
@@ -2087,7 +2087,7 @@ body {
 .hero h1 em,
 .project-intro>p,
 .build-statement {
-    color: #0437f2
+    color: #a50034
 }
 
 .header-actions {
@@ -2101,9 +2101,9 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid #d2dcff;
-    background: #edf1ff;
-    color: #0437f2;
+    border: 1px solid #ecc2cf;
+    background: #fbeef2;
+    color: #a50034;
     border-radius: 4px;
     padding: 9px 12px;
     font-size: 11px;
@@ -2206,25 +2206,25 @@ body {
 }
 
 :root {
-    --green: #315eca;
-    --mint: #edf1fc
+    --green: #6b0021;
+    --mint: #fbeef2
 }
 
 .hero h1 em,
 .build-statement {
-    color: #315eca
+    color: #6b0021
 }
 
 .project-no,
 .button,
 .mail-link {
-    background: #315eca;
-    border-color: #315eca;
+    background: #6b0021;
+    border-color: #6b0021;
     color: #fff
 }
 
 .project-intro>p::before {
-    background: #315eca
+    background: #6b0021
 }
 
 .trait,
@@ -2233,20 +2233,20 @@ body {
 .capability-proof,
 .foundation-row b,
 .principle-evidence {
-    color: #315eca
+    color: #6b0021
 }
 
 .hero-specialties span,
 .career-link,
 .button.secondary {
-    background: #edf1fc;
+    background: #fbeef2;
     border-color: #d5def4;
-    color: #315eca
+    color: #6b0021
 }
 
 .case .case-details>summary {
-    background: #edf1f9;
-    color: #315eca
+    background: #faf0f3;
+    color: #6b0021
 }
 
 .decisions .decision {
@@ -2409,7 +2409,7 @@ body {
     font-size: 10px;
     font-weight: 500;
     letter-spacing: .6px;
-    color: #596575;
+    color: #6b6b6b;
     margin-left: 10px
 }
 
@@ -2437,8 +2437,8 @@ body {
 }
 
 .global-menu a.is-current {
-    background: #eaf0fd;
-    color: #315eca
+    background: #fbeef2;
+    color: #6b0021
 }
 
 .global-menu a:hover {
@@ -2457,12 +2457,12 @@ body {
 
 .global-submenu a {
     font-size: 11px;
-    color: #596575;
+    color: #6b6b6b;
     text-decoration: none
 }
 
 .global-submenu a:hover {
-    color: #315eca
+    color: #6b0021
 }
 
 html {
@@ -2477,7 +2477,7 @@ html {
 }
 
 /* 도표 범례 색상과 비교 막대 길이 */
-.visual-style-1 { background:#e8f2fb;border-color:#83a7c4 }
+.visual-style-1 { background:#fcf0f4;border-color:#83a7c4 }
 .visual-style-2 { background:#f0ebf9;border-color:#a897be }
 .visual-style-3 { background:#fff4dc;border-color:#c5a363 }
 .visual-style-4 { background:#e6f3ec;border-color:#80aa94 }

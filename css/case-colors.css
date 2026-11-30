@@ -1,0 +1,37 @@
+/* 프로젝트별 고유 색상. 경력기술서(라이나생명)와 같은 체계:
+   01 견적 Agent = P1 파랑, 02 제작 관리 Agent = P2 틸, 03 MUSE Studio = P4 주황,
+   04 ComfyUI MCP = P7 황토, 05 VFX 파이프라인 = P6 로즈. 기조색은 남색 그대로. */
+article.case{--c:#6b0021;--ct:#fbeef2}
+article#estimate-agent{--c:#2563eb;--ct:#edf2fd}
+article#scenario-trailer{--c:#0f766e;--ct:#ebf4f3}
+article#muse-studio{--c:#c2410c;--ct:#faefeb}
+article#comfyui-mcp{--c:#a16207;--ct:#fbf4e6}
+article#vfx-pipeline{--c:#be185d;--ct:#fcebf2}
+
+article.case{border-top:3px solid var(--c)}
+article.case .case-head{background:var(--ct)}
+article.case .project-no{background:var(--c);color:#fff}
+article.case .trait{color:var(--c)}
+article.case .trait .dot{background:var(--c)}
+article.case .label,
+article.case .role b,
+article.case .decisions-label,
+article.case .decision>span,
+article.case dt,
+article.case .flow-n,
+article.case .flow-badge,
+article.case .project-metrics strong,
+article.case .full-decision h5,
+article.case .next-wide h5,
+article.case .project-intro>p,
+article.case .shot-caption span:last-child{color:var(--c)}
+article.case .project-intro>p::before{background:var(--c)}
+article.case .bar-track i{background:var(--c)}
+article.case .case-details>summary{color:var(--c);background:var(--ct)}
+article.case,article.case .case-head,article.case .project-no,article.case .case-details>summary,article.case .bar-track i{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+/* 표지의 관련 케이스 안내도 같은 색 */
+.apply-note .case-ref{font-weight:700;white-space:nowrap}
+.apply-note .case-ref.c1{color:#2563eb}
+.apply-note .case-ref.c2{color:#0f766e}
+.apply-note .case-ref.c3{color:#c2410c}

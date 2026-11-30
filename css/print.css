@@ -387,7 +387,7 @@
         font-size: 11pt !important;
         font-weight: 650;
         padding: 2.5mm 3mm;
-        background: #edf1f9;
+        background: #faf0f3;
         border-radius: 0
     }
 
@@ -744,7 +744,7 @@
     .detail-footer>.case-details>summary::before {
         content: attr(data-project-title) " / ";
         display: inline;
-        color: #596575;
+        color: #6b6b6b;
         font-size: 8pt;
         font-weight: 500;
         margin-right: 2mm
@@ -768,7 +768,7 @@
 
     .print-masthead span {
         font-size: 7pt;
-        color: #596575
+        color: #6b6b6b
     }
 }
 
@@ -870,7 +870,7 @@
     .overview-scope-grid h3 {
         font-size: 9pt;
         line-height: 1.6;
-        color: #315eca;
+        color: #6b0021;
         margin: 0 0 1.5mm
     }
 
@@ -1184,7 +1184,7 @@
     .print-closing p {
         font-size: 8pt;
         line-height: 1.8;
-        color: #596575;
+        color: #6b6b6b;
         margin: 0
     }
 
