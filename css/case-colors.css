@@ -1,7 +1,7 @@
 /* 프로젝트별 고유 색상. 경력기술서(라이나생명)와 같은 체계:
    01 견적 Agent = P1 파랑, 02 제작 관리 Agent = P2 틸, 03 MUSE Studio = P4 주황,
    04 ComfyUI MCP = P7 황토, 05 VFX 파이프라인 = P6 로즈. 기조색은 남색 그대로. */
-article.case{--c:#6b0021;--ct:#fbeef2}
+article.case{--c:#1f3a5f;--ct:#eef3f9}
 article#estimate-agent{--c:#2563eb;--ct:#edf2fd}
 article#scenario-trailer{--c:#0f766e;--ct:#ebf4f3}
 article#muse-studio{--c:#c2410c;--ct:#faefeb}

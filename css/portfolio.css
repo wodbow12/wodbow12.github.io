@@ -255,7 +255,7 @@ summary:focus-visible {
 .competency {
     padding: 23px 20px;
     background: var(--card);
-    border: 1px solid #f3eef0;
+    border: 1px solid #eef1f5;
     border-radius: 7px;
     box-shadow: 0 3px 9px #343e5403
 }
@@ -290,7 +290,7 @@ summary:focus-visible {
 
 .hero-stat {
     padding: 16px 18px;
-    border: 1px solid #f3eef0;
+    border: 1px solid #eef1f5;
     background: var(--card);
     border-radius: 6px
 }
@@ -337,7 +337,7 @@ summary:focus-visible {
 .case {
     margin-bottom: 52px;
     background: var(--card);
-    border: 1px solid #f3eef0;
+    border: 1px solid #eef1f5;
     border-radius: 7px;
     overflow: hidden;
     box-shadow: 0 3px 12px #343e5403;
@@ -918,7 +918,7 @@ th {
 .principle {
     padding: 23px;
     background: #fff;
-    border: 1px solid #f3eef0;
+    border: 1px solid #eef1f5;
     border-radius: 6px
 }
 
@@ -945,7 +945,7 @@ th {
 .tech-section {
     margin-top: 22px;
     background: #fff;
-    border: 1px solid #f3eef0;
+    border: 1px solid #eef1f5;
     padding: 25px;
     border-radius: 6px
 }
@@ -981,7 +981,7 @@ th {
 }
 
 .tech-grid li::before {
-    content: '– ';
+    content: '- ';
     color: #80aaa0
 }
 
@@ -989,7 +989,7 @@ th {
     margin: 0 0 50px;
     padding: 30px;
     background: #fff;
-    border: 1px solid #f3eef0;
+    border: 1px solid #eef1f5;
     border-radius: 7px;
     display: grid;
     grid-template-columns: 1.4fr 1fr;
@@ -1948,8 +1948,8 @@ th {
 }
 
 :root {
-    --green: #a50034;
-    --mint: #f8e6ec
+    --green: #1f4e79;
+    --mint: #e8eff7
 }
 
 .hero h1 em,
@@ -1960,7 +1960,7 @@ th {
 .trait,
 .technical-caption .caption-label,
 .principle-evidence {
-    color: #a50034
+    color: #1f4e79
 }
 
 .hero h1 em {
@@ -1969,7 +1969,7 @@ th {
 
 .project-intro>p::before,
 .project-no {
-    background: #a50034
+    background: #1f4e79
 }
 
 .project-no {
@@ -1977,14 +1977,14 @@ th {
 }
 
 .hero-specialties span {
-    background: #fbeef2;
+    background: #eef3f9;
     border-color: #d3ddff;
-    color: #a50034
+    color: #1f4e79
 }
 
 .capability-proof,
 .foundation-row b {
-    color: #a50034
+    color: #1f4e79
 }
 
 .hero-stat.capability:hover {
@@ -1998,21 +1998,21 @@ th {
 }
 
 .case .case-details>summary {
-    color: #a50034;
-    background: #fbeef2
+    color: #1f4e79;
+    background: #eef3f9
 }
 
 .button,
 .mail-link {
-    background: #a50034;
-    border-color: #a50034;
+    background: #1f4e79;
+    border-color: #1f4e79;
     color: #fff
 }
 
 .button.secondary {
-    background: #fbeef2;
+    background: #eef3f9;
     border-color: #ecc2cf;
-    color: #a50034
+    color: #1f4e79
 }
 
 .principle-evidence {
@@ -2020,7 +2020,7 @@ th {
 }
 
 .pill.secondary {
-    background: #f8e6ec;
+    background: #e8eff7;
     border-color: #dce4ff
 }
 
@@ -2087,7 +2087,7 @@ body {
 .hero h1 em,
 .project-intro>p,
 .build-statement {
-    color: #a50034
+    color: #1f4e79
 }
 
 .header-actions {
@@ -2102,8 +2102,8 @@ body {
     align-items: center;
     justify-content: center;
     border: 1px solid #ecc2cf;
-    background: #fbeef2;
-    color: #a50034;
+    background: #eef3f9;
+    color: #1f4e79;
     border-radius: 4px;
     padding: 9px 12px;
     font-size: 11px;
@@ -2206,25 +2206,25 @@ body {
 }
 
 :root {
-    --green: #6b0021;
-    --mint: #fbeef2
+    --green: #1f3a5f;
+    --mint: #eef3f9
 }
 
 .hero h1 em,
 .build-statement {
-    color: #6b0021
+    color: #1f3a5f
 }
 
 .project-no,
 .button,
 .mail-link {
-    background: #6b0021;
-    border-color: #6b0021;
+    background: #1f3a5f;
+    border-color: #1f3a5f;
     color: #fff
 }
 
 .project-intro>p::before {
-    background: #6b0021
+    background: #1f3a5f
 }
 
 .trait,
@@ -2233,20 +2233,20 @@ body {
 .capability-proof,
 .foundation-row b,
 .principle-evidence {
-    color: #6b0021
+    color: #1f3a5f
 }
 
 .hero-specialties span,
 .career-link,
 .button.secondary {
-    background: #fbeef2;
+    background: #eef3f9;
     border-color: #d5def4;
-    color: #6b0021
+    color: #1f3a5f
 }
 
 .case .case-details>summary {
     background: #faf0f3;
-    color: #6b0021
+    color: #1f3a5f
 }
 
 .decisions .decision {
@@ -2437,8 +2437,8 @@ body {
 }
 
 .global-menu a.is-current {
-    background: #fbeef2;
-    color: #6b0021
+    background: #eef3f9;
+    color: #1f3a5f
 }
 
 .global-menu a:hover {
@@ -2462,7 +2462,7 @@ body {
 }
 
 .global-submenu a:hover {
-    color: #6b0021
+    color: #1f3a5f
 }
 
 html {
