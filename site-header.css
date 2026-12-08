@@ -8,4 +8,6 @@
 @media print{.global-header{display:none}}
 
 /* 페이지마다 달랐던 머리말 글꼴과 자간 통일 */
-.global-header,.global-header a,.global-header span{font-family:"Malgun Gothic","맑은 고딕","Apple SD Gothic Neo",sans-serif!important;letter-spacing:-.035em!important}
+@font-face{font-family:SiteHeaderPretendard;src:url('assets/fonts/PretendardVariable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+.global-header,.global-header a,.global-header span{font-family:SiteHeaderPretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif!important;letter-spacing:-.01em!important}
+.global-header .global-menu a{font-size:14px}.global-header .global-menu a.header-action{font-size:13px}.global-header .global-submenu a{font-size:13px}

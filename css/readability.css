@@ -1,0 +1,61 @@
+/* 화면 가독성 보정: 포트폴리오 첫 화면 전용. 인쇄(PDF)에는 적용하지 않습니다. */
+@media screen{
+:root{--site-body:16px;--site-small:14px;--site-label:12.5px;--site-subtitle:17px}
+html body{color:#2b323b;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+/* 본문: 줄 간격을 줄이고 한 줄 길이를 제한 */
+html body .hero-description,html body .case p,html body .case li,html body .how-description,html body .principle p{line-height:1.75!important}
+html body .case .context>p:not(.label),html body .case .details-content p,html body .case .details-content li,html body .case .arch-note p{max-width:52em;color:#333a43}
+html body .hero-description{color:#333a43}
+html body .technical-caption{font-size:14px!important;line-height:1.7!important;color:#4a5460}
+/* 머리말 */
+html body .global-menu a{font-size:14px!important}
+html body .global-header .global-menu a.header-action{font-size:13px!important}
+html body .global-submenu a{font-size:13px!important;color:#4a5564}
+html body .global-brand span{font-size:11.5px!important}
+/* 표지 */
+html body .hero-specialties span{font-size:12.5px!important}
+html body .competency .label,html body .tech-section .label,html body .principle .label{font-size:11.5px!important}
+html body .foundation-row b{font-size:11.5px!important}
+html body .foundation-row span{font-size:14px!important;line-height:1.7!important;color:#3d4853}
+html body .ap-case .kw{font-size:13px!important;color:#4a5564}
+html body .ap-case .no{font-size:12px!important}
+/* 프로젝트 머리 */
+html body .case-head .trait{font-size:11.5px!important}
+html body .project-intro .role{font-size:13.5px!important;line-height:1.75!important;color:#3d4550}
+html body .project-intro .role b{font-size:11.5px!important}
+html body .project-intro .role .pstatus{font-size:12.5px!important}
+html body .chips.stack span{font-size:13px!important}
+html body .context .label{font-size:12.5px!important}
+html body .decision>span{font-size:12px!important}
+html body .details-content ul li,html body .case ul li{font-size:15px!important}
+html body .case-details summary{font-size:14px!important}
+/* 그림과 표 */
+html body .arch-row span{font-size:13px!important;line-height:1.45!important}
+html body .arch-tag{font-size:12.5px!important}
+html body .arch-figure figcaption,html body .coordination-figure figcaption{font-size:12.5px!important;color:#55616f}
+html body .coord-top span,html body .coord-center small,html body .coord-center p,html body .coord-bottom,html body .evidence-chain span{font-size:12px!important}
+html body .workflow-legend span{font-size:12.5px!important}
+html body .workflow-note{font-size:13px!important}
+html body .case table th{font-size:12.5px!important;color:#4d5a55}
+html body .case table td{font-size:14px!important}
+html body .data-grid dt{font-size:13px!important}
+html body .io-list li{font-size:14px!important}
+html body .bar-row span,html body .bar-row b{font-size:13px!important}
+html body .evidence-note,html body .metric-note{font-size:12.5px!important;line-height:1.65!important;color:#4a5563}
+html body .full-decision h5,html body .evidence-wide h5,html body .arch-note h5{font-size:15px!important}
+html body .project-metrics small{font-size:12px!important;line-height:1.5!important;color:#4a5460}
+html body .repo-link,html body .repo-link a,html body .repo-link b{font-size:14px!important}
+/* 개발 역량, 바닥글 */
+html body .tech-grid h3{font-size:13px!important}
+html body .principle-evidence{font-size:13px!important}
+html body .site-foot span{font-size:12px!important}
+/* 한글 라벨의 넓은 자간 축소, 작은 주석 크기 보정 */
+html body .eyebrow,html body .label,html body .decisions-label,html body .section-top span,html body .context .label{letter-spacing:.02em!important}
+html body .case .evidence-wide p.evidence-note,html body .case .detail-footer p.metric-note,html body .case p.evidence-note{font-size:12.5px!important;line-height:1.65!important}
+html body .screen-bar span{font-size:11px!important}
+}
+@media screen and (max-width:760px){
+:root{--site-body:15.5px;--site-small:13.5px;--site-label:12px;--site-subtitle:16px}
+html body .arch-row span{font-size:12px!important}
+html body .project-intro .role{font-size:13px!important}
+}
