@@ -53,9 +53,23 @@ html body .site-foot span{font-size:12px!important}
 html body .eyebrow,html body .label,html body .decisions-label,html body .section-top span,html body .context .label{letter-spacing:.02em!important}
 html body .case .evidence-wide p.evidence-note,html body .case .detail-footer p.metric-note,html body .case p.evidence-note{font-size:12.5px!important;line-height:1.65!important}
 html body .screen-bar span{font-size:11px!important}
+/* 입력에서 결과물까지: 목록을 흐름도 위에 전체 폭으로 배치 (좁은 칸에서 글자가 세로로 쪼개지던 문제) */
+html body .case .case-details .flow-layout{display:block!important}
+html body .case .case-details .flow-layout>.data-grid{margin:0 0 24px!important}
+html body .case .case-details .flow-layout>.data-grid>div{grid-template-columns:88px minmax(0,1fr)!important}
+html body .case .case-details .flow-chart-area{max-width:940px;margin:0 auto}
 }
 @media screen and (max-width:760px){
 :root{--site-body:15.5px;--site-small:13.5px;--site-label:12px;--site-subtitle:16px}
 html body .arch-row span{font-size:12px!important}
 html body .project-intro .role{font-size:13px!important}
+/* 좁은 화면: 목록과 구성도를 한 줄로 풀어 글자가 쪼개지지 않게 */
+html body .case .case-details .flow-layout>.data-grid>div{grid-template-columns:1fr!important;gap:6px!important}
+html body .io-list{columns:1!important}
+html body .arch-layer{display:block!important}
+html body .arch-layer .arch-tag{display:block!important;text-align:left!important;width:auto!important;margin:0 0 6px!important}
+html body .arch-row{display:flex!important;flex-wrap:wrap!important;gap:6px!important}
+html body .arch-row span{flex:1 1 calc(50% - 6px)!important;min-width:0}
+html body .flow-chart-area .diagram-scroll{width:100%!important;overflow-x:auto!important}
+html body .flow-chart-area .workflow-svg{min-width:620px!important}
 }
