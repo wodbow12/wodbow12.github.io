@@ -346,7 +346,7 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                 </div>
                 <div class="ap-cases">
 <a class="ap-case c0" href="#estimate-agent"><span class="no">01</span><b>견적 검토 Agent</b><span class="per">2025.01 ~ 2026.08, 기술 리드(2인)</span><span class="desc">폐쇄망 LLM으로 사내 문서, 과거 사례, 제작 현황을 찾아 견적서 초안 작성. 계산은 코드, 확정은 담당자</span><span class="res">검토 7일에서 평균 1일(도입 후 입찰 4건 기준), 4개월 실사용</span><span class="kw">7일에서 평균 1일, 실사용</span></a>
-<a class="ap-case c2" href="#llm-serving"><span class="no">02</span><b>LLM 서빙과 공통 추론 API</b><span class="per">2025.01 ~ 2026.01, 2인</span><span class="desc">H100으로 최초 LLM 서빙 구축 후 H200 서버로 교체. vLLM, LM Studio와 공통 추론 API 계층 구성</span><span class="res">사내 AI 서비스 3종을 외부 API 없이 처리</span><span class="kw">폐쇄망 GPU, 3종 연계</span></a>
+<a class="ap-case c2" href="#llm-serving"><span class="no">02</span><b>LLM 서빙과 공통 추론 API</b><span class="per">2024 ~ 2026.08, 2인</span><span class="desc">H100 사양 선정과 최초 구축, H200 전환 제안과 사양 선정. vLLM, LM Studio와 공통 추론 API 구성</span><span class="res">사내 AI 서비스 3종을 외부 API 없이 처리</span><span class="kw">폐쇄망 GPU, 3종 연계</span></a>
 <a class="ap-case c1" href="#scenario-trailer"><span class="no">03</span><b>제작 관리 플랫폼</b><span class="per">2025.10 ~ 2026.07, 기술 리드(5인)</span><span class="desc">시나리오 분석을 견적, 콘셉트, 영상, 트레일러 제작으로 잇는 정부 과제 플랫폼. 조회 Tool 6개, 실행 Action 28개</span><span class="res">씬 분석 13분에서 4.5분, KCON JAPAN 2026 상영</span><span class="kw">DB, 큐, CI, API 연계</span></a>
 <a class="ap-case c3" href="#muse-studio"><span class="no">04</span><b>멀티 에이전트 콘텐츠 제작 도구</b><span class="per">2026.06 ~ 08, 단독 개발</span><span class="desc">여러 AI 모델의 생성과 검토 결과를 사람이 승인해 반영하는 콘텐츠 제작 도구. 웹, 데스크톱, API를 단독 개발</span><span class="res">사내 배포, 일부 팀 실사용</span><span class="kw">단독 개발, 사내 배포</span></a>
 <a class="ap-case c4" href="#vfx-pipeline"><span class="no">05</span><b>VFX 공통 제작 파이프라인</b><span class="per">2023.03 ~ 2026.08, 2인</span><span class="desc">7개 제작 파트의 요구를 조율해 5개 공정의 파일 처리, 검수, 인계 기준을 표준화하고 자동 검수 도구 개발</span><span class="res">샷당 PM 수작업 8단계에서 4단계</span><span class="kw">7개 파트, 5개 공정</span></a>
@@ -584,7 +584,7 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                 </div><span class="trait"><i class="dot" aria-hidden="true"></i>LLM SERVING / INFERENCE API</span>
             </div>
             <div class="project-intro">
-                <div class="role"><span class="pstatus">사내 운영</span><b>ROLE</b>LLM 서버 기술 설계, 구축, 운영(2인), 사내 서비스 연계, 2025.01 ~ 2026.01</div>
+                <div class="role"><span class="pstatus">사내 운영</span><b>ROLE</b>GPU 서버 도입과 교체 제안, 하드웨어 사양 선정, 공급업체 견적 비교와 기술 협의, 서버 설치 협업, 접근 정책과 방화벽 구성, LLM 서빙 환경 구축과 운영(2인), 공통 추론 API 개발(2025.01 ~ 2026.01), 2024 ~ 2026.08</div>
                 <p>외부 AI API를 쓸 수 없는 폐쇄망에서 사내 AI 서비스 3종이 같은 인터페이스로 쓰는 GPU 추론 환경과 공통 추론 API 계층</p>
                 <div class="chips stack"><span>NVIDIA H100</span><span>NVIDIA H200 NVL 2장</span><span>Ubuntu</span><span>CUDA</span><span>PyTorch</span><span>vLLM</span><span>LM Studio</span><span>Qwen, Gemma 계열</span><span>BGE-M3</span><span>Tensor Parallel</span><span>SSE</span></div>
                 <div class="context">
