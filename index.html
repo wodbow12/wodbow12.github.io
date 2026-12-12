@@ -310,7 +310,7 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
 </script>
 <style>/* closing-spacing: 맺음 인사를 기술 스택과 띄우고 구분선 추가 */
 @media print{section.print-closing{margin-top:14mm!important;padding-top:8mm!important;border-top:.25mm solid #d9dde3!important;break-inside:avoid!important}section.print-closing>h2{margin-bottom:2.5mm!important}section.print-closing .closing-name{margin-bottom:1.5mm!important}}</style>
-<style id="rag-eval-style">@media print{.ap-case[href="#rag-eval"]{display:none!important}}#rag-eval .arch-figure{padding:2mm 2mm 1.5mm;gap:1.1mm}#rag-eval .arch-row span{font-size:7pt;padding:1.1mm 1mm;line-height:1.25}#rag-eval .coordination-figure{min-height:0!important;padding:2.5mm 2mm!important}#rag-eval .detail-footer{display:none!important}#rag-eval .overview-metrics{margin-bottom:0!important}#rag-eval .print-overview-scope{margin-top:3mm!important}#rag-eval{--c:#475569;--ct:#f1f3f6}#rag-eval{padding-bottom:0!important;margin-bottom:0!important}</style>
+<style id="infra-history-style">@media(min-width:801px){.tech-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}.tech-grid>div:first-child,.tech-grid>div:last-child{grid-column:span 2}}@media print{html body .tech-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}html body .tech-grid>div:first-child,html body .tech-grid>div:last-child{grid-column:span 2}html body .hero-description{line-height:1.6!important}}.infra-table-wrap{overflow-x:auto}.infra-table caption{text-align:left;font-size:.82em;color:#64756c;padding-bottom:.3rem}.infra-table td:first-child{white-space:nowrap}.infra-table td:last-child{white-space:nowrap}@media(max-width:760px){.infra-table td:first-child{white-space:normal}.infra-table td:last-child{white-space:normal;min-width:4.2em}}</style><style id="rag-eval-style">@media print{.ap-case[href="#rag-eval"]{display:none!important}}#rag-eval .arch-figure{padding:2mm 2mm 1.5mm;gap:1.1mm}#rag-eval .arch-row span{font-size:7pt;padding:1.1mm 1mm;line-height:1.25}#rag-eval .coordination-figure{min-height:0!important;padding:2.5mm 2mm!important}#rag-eval .detail-footer{display:none!important}#rag-eval .overview-metrics{margin-bottom:0!important}#rag-eval .print-overview-scope{margin-top:3mm!important}#rag-eval{--c:#475569;--ct:#f1f3f6}#rag-eval{padding-bottom:0!important;margin-bottom:0!important}</style>
 </head>
 
 <body id="top"><a class="skip" href="#projects">프로젝트 본문으로 이동</a>
@@ -325,7 +325,7 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                 <div>
                     <p class="eyebrow">소프트웨어 엔지니어, 2012년부터</p>
                     <h1><em>현업의 문제</em>를<br>AI 서비스로<br>설계하고 구현합니다.</h1>
-                    <p class="hero-description">2012년부터 제조, 콘텐츠 제작, 커머스 현장에서 요구사항 분석, 설계, 풀스택 개발, 운영을 담당했습니다. 2023년 8월 생성형 AI를 도입했고, 2024년 사내에 설치한 H100 서버로 <strong>최초 온프레미스 LLM 서빙 환경</strong>을 구축했습니다. 2025년 H200 서버로 교체하고 RAG, AI Agent를 개발했습니다. 직접 제안해 기술 리드로 구현한 <strong>견적 검토 Agent로 초안 작성까지 걸리던 기간을 7일에서 평균 1일로</strong> 줄였습니다.</p>
+                    <p class="hero-description">2012년부터 제조, 콘텐츠 제작, 커머스 현장에서 요구사항 분석, 설계, 풀스택 개발, 운영을 담당했습니다. 2023년 8월 생성형 AI를 도입했고, 2024년 H100 대여 서버 사양을 직접 선정해 <strong>최초 온프레미스 LLM 서빙 환경</strong>을 구축했습니다. 2025년 H200 서버 전환 제안과 사양 선정, 공급업체 기술 협의를 맡았고 RAG, AI Agent를 개발했습니다. 직접 제안해 기술 리드로 구현한 <strong>견적 검토 Agent로 초안 작성까지 걸리던 기간을 7일에서 평균 1일로</strong> 줄였습니다.</p>
                     <div class="hero-specialties"><span>Python, Node.js API</span><span>LLM 서빙과 공통 추론 API</span><span>Agent Workflow와 RAG</span><span>회귀 테스트와 CI</span><span>배포, 로그, 운영 개선</span></div>
                 </div>
                 <aside class="competency" aria-label="주요 기술 기반">
@@ -333,7 +333,7 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                     <div class="foundation-row"><b>APPLICATION</b><span>Python(Flask, FastAPI) / Node.js(Fastify) / Celery, Redis / React, TypeScript</span></div>
                     <div class="foundation-row"><b>AI / AGENT</b><span>LLM API / Agent Tool / RAG / MCP / Langfuse / Claude Code</span>
                     </div>
-                    <div class="foundation-row"><b>INFRASTRUCTURE</b><span>PostgreSQL, MSSQL, Docker Compose, GitHub Actions, Jenkins, AWS, GPU 서버</span>
+                    <div class="foundation-row"><b>INFRASTRUCTURE</b><span>GPU 서버, Ubuntu, CUDA, vLLM, Docker Compose, AWS, Jenkins, GitHub Actions</span>
                     </div>
                 </aside>
             </div>
@@ -341,12 +341,12 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                 <div class="ap-top">
                     
                     <div class="ap-item"><span class="ap-label">업무 개선</span><span class="ap-val"><a class="ap-proj" href="#estimate-agent">PROJECT 01 견적 검토 Agent</a>로 검토 착수부터 초안까지 <b>7일에서 평균 1일</b>(도입 전 기록과 도입 후 입찰 4건 평균 비교, 4개월 실사용)</span></div>
-                    <div class="ap-item"><span class="ap-label">LLM 서빙</span><span class="ap-val"><a class="ap-proj" href="#llm-serving">PROJECT 02 공통 추론 API</a>로 사내 AI 서비스 <b>3종을 외부 API 없이</b> 처리</span></div>
+                    <div class="ap-item"><span class="ap-label">LLM 서빙</span><span class="ap-val"><a class="ap-proj" href="#llm-serving">PROJECT 02 공통 추론 API</a>로 사내 AI 서비스 <b>3종의 LLM 추론을 외부 API 없이</b> 처리</span></div>
                     <div class="ap-item"><span class="ap-label">설계와 검증</span><span class="ap-val"><a class="ap-proj" href="#muse-studio">PROJECT 04 멀티 에이전트 콘텐츠 제작 도구</a> 단독 설계, 개발, 사내 배포, <b>검증 통과 변경만</b> 반영</span></div>
                 </div>
                 <div class="ap-cases">
 <a class="ap-case c0" href="#estimate-agent"><span class="no">01</span><b>견적 검토 Agent</b><span class="per">2025.01 ~ 2026.08, 기술 리드(2인)</span><span class="desc">폐쇄망 LLM으로 사내 문서, 과거 사례, 제작 현황을 찾아 견적서 초안 작성. 계산은 코드, 확정은 담당자</span><span class="res">검토 7일에서 평균 1일(도입 후 입찰 4건 기준), 4개월 실사용</span><span class="kw">7일에서 평균 1일, 실사용</span></a>
-<a class="ap-case c2" href="#llm-serving"><span class="no">02</span><b>LLM 서빙과 공통 추론 API</b><span class="per">2024 ~ 2026.08, 2인</span><span class="desc">H100 사양 선정과 최초 구축, H200 전환 제안과 사양 선정. vLLM, LM Studio와 공통 추론 API 구성</span><span class="res">사내 AI 서비스 3종을 외부 API 없이 처리</span><span class="kw">폐쇄망 GPU, 3종 연계</span></a>
+<a class="ap-case c2" href="#llm-serving"><span class="no">02</span><b>GPU 인프라와 추론 API</b><span class="per">2024 ~ 2026.08, 2인</span><span class="desc">H100 사양 선정과 최초 구축, H200 전환 제안과 사양 선정. vLLM, LM Studio와 공통 추론 API 구성</span><span class="res">사내 AI 서비스 3종의 LLM 추론을 외부 API 없이 처리</span><span class="kw">폐쇄망 GPU, 3종 연계</span></a>
 <a class="ap-case c1" href="#scenario-trailer"><span class="no">03</span><b>제작 관리 플랫폼</b><span class="per">2025.10 ~ 2026.07, 기술 리드(5인)</span><span class="desc">시나리오 분석을 견적, 콘셉트, 영상, 트레일러 제작으로 잇는 정부 과제 플랫폼. 조회 Tool 6개, 실행 Action 28개</span><span class="res">씬 분석 13분에서 4.5분, KCON JAPAN 2026 상영</span><span class="kw">DB, 큐, CI, API 연계</span></a>
 <a class="ap-case c3" href="#muse-studio"><span class="no">04</span><b>멀티 에이전트 콘텐츠 제작 도구</b><span class="per">2026.06 ~ 08, 단독 개발</span><span class="desc">여러 AI 모델의 생성과 검토 결과를 사람이 승인해 반영하는 콘텐츠 제작 도구. 웹, 데스크톱, API를 단독 개발</span><span class="res">사내 배포, 일부 팀 실사용</span><span class="kw">단독 개발, 사내 배포</span></a>
 <a class="ap-case c4" href="#vfx-pipeline"><span class="no">05</span><b>VFX 공통 제작 파이프라인</b><span class="per">2023.03 ~ 2026.08, 2인</span><span class="desc">7개 제작 파트의 요구를 조율해 5개 공정의 파일 처리, 검수, 인계 기준을 표준화하고 자동 검수 도구 개발</span><span class="res">샷당 PM 수작업 8단계에서 4단계</span><span class="kw">7개 파트, 5개 공정</span></a>
@@ -450,7 +450,7 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                     </div>
                     <div>
                         <h3>구현과 확인 범위</h3>
-                        <p>PM 3명과 슈퍼바이저 1명이 4개월간 실사용. 2026년 6월 파일 업로드부터 Excel 출력까지 10개 검증 단계 통합 테스트 통과.<br>모델 선정 근거와 검증 조건은 다음 페이지에 정리했습니다.</p>
+                        <p>PM 3명과 슈퍼바이저 1명이 4개월간 실사용. 2026년 6월 파일 업로드부터 Excel 출력까지 10개 검증 단계 통합 테스트 통과.<br>모델 선정 근거와 검증 조건은 아래 상세 내용에 정리했습니다.</p>
                     </div>
                 </div>
             </section>
@@ -580,8 +580,8 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
         <article class="case" id="llm-serving">
             <div class="case-head">
                 <div class="case-heading"><span class="project-no">PROJECT 02</span>
-                    <h2>폐쇄망 GPU LLM 서빙과 공통 추론 API</h2>
-                </div><span class="trait"><i class="dot" aria-hidden="true"></i>LLM SERVING / INFERENCE API</span>
+                    <h2>폐쇄망 GPU LLM 인프라 구축, 운영과 공통 추론 API</h2>
+                </div><span class="trait"><i class="dot" aria-hidden="true"></i>GPU INFRASTRUCTURE / LLM SERVING</span>
             </div>
             <div class="project-intro">
                 <div class="role"><span class="pstatus">사내 운영</span><b>ROLE</b>GPU 서버 도입과 교체 제안, 하드웨어 사양 선정, 공급업체 견적 비교와 기술 협의, 서버 설치 협업, 접근 정책과 방화벽 구성, LLM 서빙 환경 구축과 운영(2인), 공통 추론 API 개발(2025.01 ~ 2026.01), 2024 ~ 2026.08</div>
@@ -590,7 +590,7 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                 <div class="context">
                     <p class="label">개발 배경</p>
                     <p>제작 업무 데이터는 외부 AI API로 보낼 수 없었고 문서 검색, 견적 분석, 이미지 생성 등 사내 AI 기능이 각자 추론 서버를 붙이면 모델이나 서빙 백엔드를 바꿀 때마다 서비스별 연동 코드를 고쳐야 했습니다.</p>
-                    <p>2024년 NVIDIA H100 GPU 서버를 1년간 대여해 사내에 설치하고 최초 온프레미스 LLM 서빙 환경을 구축했고, 2025년에는 H200 NVL 141GB GPU 2장 기반 서버로 교체했습니다. 서비스들이 서빙 백엔드를 몰라도 되도록 채팅과 임베딩 호출을 하나의 추론 계층으로 묶었습니다.</p>
+                    <p>2024년 NVIDIA H100 GPU 대여 서버 사양을 직접 선정하고 최초 온프레미스 LLM 서빙 환경을 구축했습니다. 2025년에는 H200 서버 전환을 제안하고 하드웨어 사양 선정, 공급업체 견적 비교와 기술 협의를 담당했습니다. 서버의 물리적 설치는 공동으로 수행했고 접근 정책과 방화벽은 직접 구성했습니다. 서비스들이 서빙 백엔드를 몰라도 되도록 채팅과 임베딩 호출을 하나의 추론 계층으로 묶었습니다.</p>
                 </div>
             </div>
             <div class="case-grid">
@@ -646,11 +646,11 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                 </div>
             </section>
             <div class="overview-metrics"><div class="project-metrics detail-test-metrics" style="grid-template-columns:repeat(2,minmax(0,1fr))!important">
-                                <div><strong>3종</strong><small>사내 추론 서비스, 외부 API 없음</small></div>
+                                <div><strong>3종</strong><small>사내 AI 서비스, LLM 추론은 외부 API 없이 처리</small></div>
                                 <div><strong>2종</strong><small>서빙 백엔드(vLLM, LM Studio)</small></div>
                             </div></div>
             <div class="detail-footer">
-
+<section class="design-detail infra-history"><h4>GPU 인프라 도입과 운영 과정</h4><div class="infra-table-wrap"><table class="model-table infra-table"><caption>시기별 수행 업무와 수행 범위</caption><thead><tr><th scope="col">시기</th><th scope="col">업무</th><th scope="col">수행 범위</th></tr></thead><tbody><tr><td>2024년</td><td>H100 대여 서버 사양 선정, 최초 온프레미스 LLM 환경 구축</td><td>사양 선정 직접 수행</td></tr><tr><td>2025년</td><td>H200 서버 전환 제안, CPU, GPU, RAM, 스토리지 사양 선정, 공급업체 견적 비교와 기술 협의</td><td>직접 수행</td></tr><tr><td>도입 시</td><td>서버 랙 설치, 전원과 네트워크 케이블 연결</td><td>공동 수행</td></tr><tr><td>도입 시</td><td>서버 접근 정책과 방화벽 구성</td><td>직접 수행</td></tr><tr><td>2025.01 ~ 2026.01</td><td>폐쇄망 공통 서빙 환경과 추론 API 구축, 부하 시험과 서빙 설정 조정</td><td>구축과 운영 2인</td></tr><tr><td>2026.03 ~ 2026.06</td><td>신규 모델 실행 환경 구성과 업데이트, 성능 시험, GPU 메모리 점유 확인, OOM 문제 분석, 서버 유지보수 대응</td><td>수행</td></tr><tr><td>2026.08</td><td>운영 문서 작성과 업무 인수인계</td><td>수행</td></tr></tbody></table></div></section>
             </div>
         </article>
 
@@ -719,7 +719,7 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                     <div>
                         <h3>구현과 확인 범위</h3>
                         <p>2026년 7월 시나리오 PDF 1건으로 통합 테스트를 진행해 61개 씬 분석, 콘셉트 이미지 72개, 서로 다른 영상 18개, 60초 MP4 출력을 확인했습니다. Tool, Action, 서킷 브레이커, 가드를 pytest로 검증하고 백엔드 테스트 파일 98개로 회귀를 관리합니다.<br>선택 반영과 품질 관련 검증
-                            조건은 다음 페이지에 정리했습니다.</p>
+                            조건은 아래 상세 내용에 정리했습니다.</p>
                     </div>
                 </div>
             </section>
@@ -1285,6 +1285,26 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                             <li>React / TypeScript</li>
                             <li>Java, Kotlin (Android 앱)</li>
                             <li>Celery, Redis, 비동기 작업</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>GPU / INFRA</h3>
+                        <ul>
+                            <li>GPU 서버 사양 선정</li>
+                            <li>Ubuntu / NVIDIA Driver</li>
+                            <li>CUDA / PyTorch</li>
+                            <li>vLLM / LM Studio</li>
+                            <li>Tensor Parallel</li>
+                            <li>Docker Compose / AWS</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>OPERATIONS / SECURITY</h3>
+                        <ul>
+                            <li>접근 정책, 방화벽 구성</li>
+                            <li>동시 요청 제어, 지연 분석</li>
+                            <li>Prometheus, Grafana</li>
+                            <li>Jenkins / GitHub Actions</li>
                         </ul>
                     </div>
                     <div>
