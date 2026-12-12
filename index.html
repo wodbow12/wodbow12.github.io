@@ -310,10 +310,11 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
 </script>
 <style>/* closing-spacing: 맺음 인사를 기술 스택과 띄우고 구분선 추가 */
 @media print{section.print-closing{margin-top:14mm!important;padding-top:8mm!important;border-top:.25mm solid #d9dde3!important;break-inside:avoid!important}section.print-closing>h2{margin-bottom:2.5mm!important}section.print-closing .closing-name{margin-bottom:1.5mm!important}}</style>
+<style id="rag-eval-style">@media print{.ap-case[href="#rag-eval"]{display:none!important}}#rag-eval .arch-figure{padding:2mm 2mm 1.5mm;gap:1.1mm}#rag-eval .arch-row span{font-size:7pt;padding:1.1mm 1mm;line-height:1.25}#rag-eval .coordination-figure{min-height:0!important;padding:2.5mm 2mm!important}#rag-eval .detail-footer{display:none!important}#rag-eval .overview-metrics{margin-bottom:0!important}#rag-eval .print-overview-scope{margin-top:3mm!important}#rag-eval{--c:#475569;--ct:#f1f3f6}#rag-eval{padding-bottom:0!important;margin-bottom:0!important}</style>
 </head>
 
 <body id="top"><a class="skip" href="#projects">프로젝트 본문으로 이동</a>
-    <header class="global-header"><div class="global-header-inner"><div class="global-top"><a class="global-brand" href="./">이동원 <span>AI / AX / FULL-STACK</span></a><nav class="global-menu" aria-label="주 메뉴"><a href="./" class="is-current" aria-current="page">포트폴리오</a><a href="info/">Info</a><a class="header-action" href="mailto:wodbow12@gmail.com">wodbow12@gmail.com</a></nav></div><nav class="global-submenu" aria-label="페이지 내 이동"><a href="#top">소개</a><a href="#estimate-agent">견적 검토 Agent</a><a href="#llm-serving">LLM 서빙</a><a href="#scenario-trailer">제작 관리 플랫폼</a><a href="#muse-studio">멀티 에이전트 콘텐츠 제작 도구</a><a href="#vfx-pipeline">VFX 파이프라인</a><a href="#comfyui-mcp">MCP 서버</a><a href="#manufacturing">제조 업무 시스템</a><a href="#how-i-build">개발 역량</a></nav></div></header>
+    <header class="global-header"><div class="global-header-inner"><div class="global-top"><a class="global-brand" href="./">이동원 <span>AI / AX / FULL-STACK</span></a><nav class="global-menu" aria-label="주 메뉴"><a href="./" class="is-current" aria-current="page">포트폴리오</a><a href="info/">Info</a><a class="header-action" href="mailto:wodbow12@gmail.com">wodbow12@gmail.com</a></nav></div><nav class="global-submenu" aria-label="페이지 내 이동"><a href="#top">소개</a><a href="#estimate-agent">견적 검토 Agent</a><a href="#llm-serving">LLM 서빙</a><a href="#scenario-trailer">제작 관리 플랫폼</a><a href="#muse-studio">멀티 에이전트 콘텐츠 제작 도구</a><a href="#vfx-pipeline">VFX 파이프라인</a><a href="#comfyui-mcp">MCP 서버</a><a href="#manufacturing">제조 업무 시스템</a><a href="#rag-eval">RAG 평가</a><a href="#how-i-build">개발 역량</a></nav></div></header>
     <main class="wrap">
         <div class="print-masthead"><strong>이동원 | AI Agent 풀스택 개발자 포트폴리오</strong><span><a
                     href="tel:01031267598">010-3126-7598</a><br><a
@@ -351,10 +352,11 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
 <a class="ap-case c4" href="#vfx-pipeline"><span class="no">05</span><b>VFX 공통 제작 파이프라인</b><span class="per">2023.03 ~ 2026.08, 2인</span><span class="desc">7개 제작 파트의 요구를 조율해 5개 공정의 파일 처리, 검수, 인계 기준을 표준화하고 자동 검수 도구 개발</span><span class="res">샷당 PM 수작업 8단계에서 4단계</span><span class="kw">7개 파트, 5개 공정</span></a>
 <a class="ap-case c5" href="#comfyui-mcp"><span class="no">06</span><b>ComfyUI MCP 서버</b><span class="per">2026.10, 개인 프로젝트</span><span class="desc">LLM 에이전트가 의미 파라미터만으로 이미지 생성을 호출하는 MCP 서버. 공개 저장소(MIT)</span><span class="res">테스트 28건, 재시도 힌트와 복구 흐름 검증</span><span class="kw">개인, 공개 저장소</span></a>
 <a class="ap-case c6" href="#manufacturing"><span class="no">07</span><b>제조 업무 시스템</b><span class="per">2020.01 ~ 2022.06, 한국선재 전산팀</span><span class="desc">제조 계열 2개 법인의 수주, 발주, 입출고, 재고 관리 시스템과 Android 바코드, QR 현장 입력</span><span class="res">현장에서 입출고 등록, 재고 조회와 실사</span><span class="kw">2개 법인, 현장 바코드</span></a>
+<a class="ap-case c6" href="#rag-eval"><span class="no">08</span><b>RAG 품질 평가 도구</b><span class="per">2026.12 ~ 진행 중, 개인 프로젝트</span><span class="desc">청크 크기, 검색 방식, 재순위에 따른 검색 품질을 같은 문항으로 비교하는 평가 도구. 영문 문서 1,963개, 한국어 질문 100문항</span><span class="res">Recall@5 BM25 0.250, 벡터 0.744, 번역 하이브리드와 재순위 0.850</span><span class="kw">개인, 진행 중</span></a>
 </div>
             </section>
             </section>
-        <div class="section-top" id="projects"><span><i class="dot" aria-hidden="true"></i>프로젝트 [01 ~ 07]</span><span>개발 배경 / 설계 / 구현 / 검증</span></div>
+        <div class="section-top" id="projects"><span><i class="dot" aria-hidden="true"></i>프로젝트 [01 ~ 08]</span><span>개발 배경 / 설계 / 구현 / 검증</span></div>
         <article class="case" id="estimate-agent">
             <div class="case-head">
                 <div class="case-heading"><span class="project-no">PROJECT 01</span>
@@ -1143,6 +1145,90 @@ if(mq.matches)document.addEventListener('DOMContentLoaded',snap);
                                 <div><strong>4개 업무</strong><small>수주, 발주, 입출고, 재고</small></div>
                                 <div><strong>5인</strong><small>전산팀 개발과 운영</small></div>
                                 <div><strong>2년 5개월</strong><small>2020.01 ~ 2022.06</small></div>
+                            </div></div>
+            <div class="detail-footer">
+
+            </div>
+        </article>
+        <article class="case" id="rag-eval">
+            <div class="case-head">
+                <div class="case-heading"><span class="project-no">PROJECT 08</span>
+                    <h2>RAG 품질 평가 도구 (개인 프로젝트, 진행 중)</h2>
+                </div><span class="trait"><i class="dot" aria-hidden="true"></i>RAG EVALUATION</span>
+            </div>
+            <div class="project-intro">
+                <div class="role"><span class="pstatus">개인 프로젝트</span><b>ROLE</b>설계 및 단독 개발, 2026.12 ~ 진행 중</div>
+                <p>RAG 검색 설정을 바꿀 때마다 품질이 어떻게 달라지는지 같은 문항으로 측정해 비교하는 평가 도구</p>
+                <div class="chips stack"><span>Python</span><span>Ollama(CPU)</span><span>bge-m3</span><span>BM25</span><span>Cross Encoder 재순위</span><span>qwen2.5</span><span>pytest</span></div>
+                <div class="context">
+                    <p class="label">개발 배경</p>
+                    <p>RAG는 청크 크기, 검색 방식, 재순위 여부에 따라 결과가 달라집니다.<br>설정을 바꾸기 전과 후를 같은 문항으로 비교할 수 있도록 검색 품질을 수치로 측정하는 도구를 만들고 있습니다.</p>
+                    <p>Blender 공식 매뉴얼(영문, 문서 1,963개)을 대상으로 한국어 질문 100문항을 만들었고, GPU가 없는 노트북 한 대에서 재현할 수 있는 범위로 설계했습니다.</p>
+                </div>
+            </div>
+            <div class="case-grid">
+                <div class="visual-column">
+                    <div class="screen-frame">
+                        <div class="screen-bar"><span><i class="screen-dots"
+                                    aria-hidden="true"><i></i><i></i><i></i></i>RAG EVALUATION</span><span>실험 구성</span></div>
+                        <figure class="coordination-figure">
+                            <div class="coord-top">
+                                <span>청크 크기 3종</span><span>검색 방식 3종</span><span>재순위 유무</span><span>임베딩 2종</span>
+                            </div>
+                            <div class="coord-line" aria-hidden="true"><i style="display:block;width:.3mm;height:5mm;margin:0 auto;background:#8b9b95"></i></div>
+                            <div class="coord-center"><small>평가 문항 100개</small><strong>검색 실험 실행기</strong>
+                                <p>Recall@5, Recall@10, MRR, nDCG@10</p>
+                            </div>
+                            <div class="coord-line" aria-hidden="true"><i style="display:block;width:.3mm;height:5mm;margin:0 auto;background:#8b9b95"></i></div>
+                            <div class="coord-bottom">설정별 결과를 하나의 표로 비교</div>
+                            <figcaption>실험 조건과 측정 지표</figcaption>
+                        </figure>
+                    </div>
+                    <p class="technical-caption"><span class="caption-label">[검색 실험 구성]</span> 측정을 마친 검색 실험의 조건을 정리한 그림입니다.</p>
+                </div>
+                <section class="architecture-section text-column">
+                    <p class="decisions-label">주요 설계 및 구현</p>
+                    <div class="decisions">
+                        <div class="decision"><span>01</span>
+                            <div>
+                                <h3>평가 문항을 유형별로 구성</h3>
+                                <p>단일 문서 50문항, 여러 문서 결합 30문항, 매뉴얼에 답이 없는 질문 20문항으로 나눴습니다. 검색 지표는 답이 없는 문항을 뺀 80문항으로 계산합니다.</p>
+                            </div>
+                        </div>
+                        <div class="decision"><span>02</span>
+                            <div>
+                                <h3>설정 문자열 하나로 실험 재현</h3>
+                                <p>청크 크기, 임베딩 모델, 검색 방식, 번역과 재순위 여부, 가중치를 문자열 하나로 지정합니다. 중단된 실행은 완료한 문항을 건너뛰고 이어서 실행합니다.</p>
+                            </div>
+                        </div>
+                        <div class="decision"><span>03</span>
+                            <div>
+                                <h3>한국어 질문과 영문 문서의 차이 보완</h3>
+                                <p>질문을 영어로 번역해 키워드 검색에 함께 쓰는 하이브리드 검색과 Cross Encoder 재순위를 더해 벡터 검색 단독과 비교했습니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <section class="arch-detail arch-overview"><h4>평가 파이프라인 구성</h4><figure class="arch-figure arch-inline"><div class="arch-layer "><b class="arch-tag">수집, 정제</b><div class="arch-row"><span>Blender 매뉴얼 수집</span><span>RST 정제</span><span>청킹(400, 800, 1,600자)</span></div></div><div class="arch-layer accent"><b class="arch-tag">색인</b><div class="arch-row"><span>bge-m3</span><span>qwen3-embedding:0.6b</span><span>Ollama(CPU)</span></div></div><div class="arch-layer "><b class="arch-tag">검색</b><div class="arch-row"><span>벡터 검색</span><span>BM25, 하이브리드</span><span>질문 번역, 재순위</span></div></div><div class="arch-layer base"><b class="arch-tag">평가</b><div class="arch-row"><span>Recall@5, Recall@10</span><span>MRR, nDCG@10</span><span>설정별 결과 표</span></div></div><figcaption>같은 문항으로 설정별 검색 품질을 비교</figcaption></figure></section>
+            <section class="print-overview-scope">
+                <p class="label">구현 범위 및 결과</p>
+                <div class="overview-scope-grid">
+                    <div>
+                        <h3>주요 산출물</h3>
+                        <p>매뉴얼 수집과 정제 스크립트, 임베딩 색인, 검색 실험 실행기, 평가 문항 100개, 설정별 결과 표, 테스트 35개.</p>
+                    </div>
+                    <div>
+                        <h3>확인한 결과와 남은 작업</h3>
+                        <p>800자 청크 기준 Recall@5는 키워드 검색(BM25) 단독 0.250, 벡터 검색 0.744, 질문 번역을 더한 하이브리드 0.825, 여기에 재순위를 더하면 0.850이었습니다. 한국어 질문으로 영문 문서를 찾을 때는 키워드 검색만으로 부족하다는 점을 수치로 확인했습니다. 답변 품질 채점은 진행 중이며 결과가 나오면 추가합니다.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="overview-metrics"><div class="project-metrics detail-test-metrics">
+                                <div><strong>100문항</strong><small>평가 데이터</small></div>
+                                <div><strong>0.744</strong><small>벡터 검색 Recall@5</small></div>
+                                <div><strong>0.850</strong><small>번역 하이브리드와 재순위</small></div>
+                                <div><strong>35개</strong><small>테스트 통과</small></div>
                             </div></div>
             <div class="detail-footer">
 
